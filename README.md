@@ -22,7 +22,7 @@ Everything unused is partly recycled. The balances, splits, conversion and selec
 | Selectivity (D to C) | 0.5 |
 | Recycled fraction | A 90%, B 90%, C 80%, D 20% |
 
-## Results
+## Key results
 
 | Method | Largest error in the equations |
 |---|---|
@@ -36,7 +36,7 @@ The solver will still give an answer when the conversion asked for is above 100%
 
 ![Feasible region](results/feasibility_map.png)
 
-## Files
+## Project structure
 
 | File | What it does |
 |---|---|
