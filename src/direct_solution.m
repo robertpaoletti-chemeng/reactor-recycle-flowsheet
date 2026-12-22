@@ -1,4 +1,5 @@
-% Assignment 2 part 1 - Direct MATLAB solution of reactor/separator/recycle system
+% DIRECT_SOLUTION  Solves the 14 flowsheet equations (A*x = b) with the backslash
+% operator, then checks conversion, selectivity and the residual.
 clear; clc;
 
 %% Inputs

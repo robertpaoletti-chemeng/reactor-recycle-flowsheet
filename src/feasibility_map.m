@@ -1,4 +1,5 @@
-% Assignment 2 part 4 - Feasibility Analysis of the Reactor/Separator/Recycle System
+% FEASIBILITY_MAP  Solves the flowsheet for 7,100 pairs of conversion and selectivity
+% and marks a case as feasible when no flowrate is negative.
 clear; clc; close all;
 
 %% Fixed inputs

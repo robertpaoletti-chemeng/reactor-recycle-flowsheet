@@ -1,3 +1,6 @@
+% GENERAL_SOLVER  Builds the flowsheet equations from a stoichiometric matrix, so
+% species and reactions can be added without rewriting the balances.
+
 clear; clc;
 
 %% =========================================================

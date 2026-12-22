@@ -1,4 +1,5 @@
-% Assignment 2 part 3 - Iterative MATLAB Solution of the Reactor/Separator/Recycle System Using the Gauss–Seidel Method
+% GAUSS_SEIDEL_SOLUTION  Reduces the flowsheet to two unknowns (the reaction extents),
+% solves them by Gauss-Seidel iteration and checks the answer against all 14 equations.
 clear; clc;
 
 %% Inputs
